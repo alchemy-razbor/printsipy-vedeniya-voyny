@@ -1,0 +1,2375 @@
+{
+  "bookId": "printsipy-vedeniya-voyny",
+  "bookTitle": "Принципы ведения войны",
+  "bookAuthor": "Карл фон Клаузевиц",
+  "totalDurationSec": 3440.23,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Вступление. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 281.29,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Осенний Бреслау, ноябрь 1831"
+        },
+        {
+          "time": 6.6,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Клаузевиц при смерти в комнате в Бреслау"
+        },
+        {
+          "time": 12.3,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Сорок лет службы — мундир на спинке стула"
+        },
+        {
+          "time": 18.28,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Несбывшаяся мечта о командовании армией"
+        },
+        {
+          "time": 28.0,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Запечатанные сургучом черновики на столе"
+        },
+        {
+          "time": 32.98,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Уход с тяжёлым бременем"
+        },
+        {
+          "time": 43.48,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Неизданные рукописи при жизни"
+        },
+        {
+          "time": 47.92,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Мария фон Клаузевиц над наследием мужа"
+        },
+        {
+          "time": 55.06,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Двадцать лет дружбы и соратничества"
+        },
+        {
+          "time": 59.84,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Начало трудного пути"
+        },
+        {
+          "time": 65.58,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Двенадцатилетний прапорщик под огнём (1793)"
+        },
+        {
+          "time": 76.08,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Ночи в Нойруппине за трудами Фридриха Великого"
+        },
+        {
+          "time": 86.7,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Встреча с Шарнхорстом в Берлинской академии"
+        },
+        {
+          "time": 99.74,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Катастрофа 1806 года и Наполеон"
+        },
+        {
+          "time": 109.88,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Наставник юного кронпринца"
+        },
+        {
+          "time": 114.38,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Весна 1812: выбор против союза с Наполеоном"
+        },
+        {
+          "time": 127.76,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Отставка и отъезд в русскую армию"
+        },
+        {
+          "time": 132.31,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Смоленск, Бородино и поход 1812 года"
+        },
+        {
+          "time": 139.84,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Снова начальник штаба, а не командующий"
+        },
+        {
+          "time": 147.12,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Необычное устройство книги"
+        },
+        {
+          "time": 151.6,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Два разных текста под одной обложкой"
+        },
+        {
+          "time": 161.54,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Двенадцать лет работы над «О войне» в Берлине"
+        },
+        {
+          "time": 172.14,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Меморандум 1812 года для юного кронпринца"
+        },
+        {
+          "time": 183.36,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Ведущая: иллюзия простого учебника"
+        },
+        {
+          "time": 193.64,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Ведущая: парадокс элементарных принципов"
+        },
+        {
+          "time": 202.9,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Круг 1: загадка названия книги"
+        },
+        {
+          "time": 212.66,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Второй парадокс судьбы книги"
+        },
+        {
+          "time": 218.5,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Старые рецепты: колонны, углы и обозы"
+        },
+        {
+          "time": 228.62,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Одна завершённая глава в огромном трактате"
+        },
+        {
+          "time": 243.88,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Глава «Что такое война?» — истинное начало"
+        },
+        {
+          "time": 253.98,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Новый взгляд: человек и мир на войне"
+        },
+        {
+          "time": 261.96,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Ведущая: главная загадка Клаузевица"
+        },
+        {
+          "time": 267.05,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Круг 2: теоретик без великих побед"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch00_0",
+          "shortsCode": "Круг 1",
+          "time": 183.56,
+          "question": "Почему книга называется «Принципы ведения войны», если в конце она объявляет сами принципы элементарными?",
+          "anchor": "Давайте остановимся уже на самой обложке. Название обещает чёткий свод…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch00_1",
+          "shortsCode": "Круг 2",
+          "time": 262.16,
+          "question": "Почему Клаузевиц первым спросил «Что такое война?», а не «как воевать» — и как человек без великих побед стал главным теоретиком?",
+          "anchor": "Вот здесь и возникает загадка, мимо которой невозможно пройти. Почему…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Движение под водой",
+      "shortTitle": "Движение под водой",
+      "duration": 271.8,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Обычный путешественник утром"
+        },
+        {
+          "time": 3.28,
+          "src": "media/slides/ch01_002.webp",
+          "title": "План на чистой карте в светлой комнате"
+        },
+        {
+          "time": 13.9,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Ощущение лёгкой прогулки"
+        },
+        {
+          "time": 18.94,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Гладкое начало пути"
+        },
+        {
+          "time": 23.76,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Небо затягивают тучи"
+        },
+        {
+          "time": 26.66,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Усталые лошади на почтовой станции"
+        },
+        {
+          "time": 34.46,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Разбитая колея и липкая грязь"
+        },
+        {
+          "time": 40.32,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Сумерки и крушение дорожного плана"
+        },
+        {
+          "time": 52.24,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Клаузевиц объясняет своё главное открытие"
+        },
+        {
+          "time": 61.7,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Слово «трение» — сопротивление механизма"
+        },
+        {
+          "time": 67.92,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Препятствия и помехи на войне"
+        },
+        {
+          "time": 76.3,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Стройная война на бумаге в кабинете"
+        },
+        {
+          "time": 82.44,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Прямоугольники дивизий на чистой карте"
+        },
+        {
+          "time": 93.16,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Живые люди вместо идеальной машины"
+        },
+        {
+          "time": 104.58,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Крушение бумажного чертежа"
+        },
+        {
+          "time": 109.94,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Утренний туман и опоздавшее донесение"
+        },
+        {
+          "time": 117.16,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Батальон в размокшей глине под дождём"
+        },
+        {
+          "time": 126.24,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Усталость, страх и неверно понятый приказ"
+        },
+        {
+          "time": 133.82,
+          "src": "media/slides/ch01_019.webp",
+          "title": "План трещит без единого выстрела"
+        },
+        {
+          "time": 140.06,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Трудность самой простоты"
+        },
+        {
+          "time": 147.36,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Образ сопротивляющейся среды"
+        },
+        {
+          "time": 152.8,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Шаг в сопротивляющуюся среду"
+        },
+        {
+          "time": 160.1,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Человек, погружённый в воду (фаза 1)"
+        },
+        {
+          "time": 168.46,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Сопротивление глубины (фаза 2)"
+        },
+        {
+          "time": 178.52,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Лёгкость шага на суше"
+        },
+        {
+          "time": 184.46,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Десять шагов по грудь в воде (фаза 3)"
+        },
+        {
+          "time": 189.68,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Вязкий отпор стихии"
+        },
+        {
+          "time": 195.22,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Тройное усилие ради одного шага"
+        },
+        {
+          "time": 200.12,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Настоящая война против бумажной"
+        },
+        {
+          "time": 210.32,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Спустя два столетия — новая иллюзия"
+        },
+        {
+          "time": 216.98,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Обещание прозрачного поля боя XXI века"
+        },
+        {
+          "time": 231.16,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Возвращение «движения под водой»"
+        },
+        {
+          "time": 244.74,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Ведущая: вопрос о человеке в воде"
+        },
+        {
+          "time": 252.64,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Ведущая: иллюзия ровного шоссе"
+        },
+        {
+          "time": 263.86,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Круг 3: движение под водой вместо чертежа"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch01_0",
+          "shortsCode": "Круг 3",
+          "time": 244.94,
+          "question": "Почему война — это «движение под водой», а не чертёж на бумаге?",
+          "anchor": "И вот главный вопрос, который рождается из этой сцены с…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Природа войны и ловушка «малой крови»",
+      "shortTitle": "Природа войны и ловушка «малой крови»",
+      "duration": 308.84,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Неожиданный ход в шестой и седьмой главах"
+        },
+        {
+          "time": 7.3,
+          "src": "media/slides/ch02_002.webp",
+          "title": "В стороне от громких сражений"
+        },
+        {
+          "time": 10.5,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Нежелание воевать по союзному договору"
+        },
+        {
+          "time": 22.46,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Маленький «формальный» отряд на дороге"
+        },
+        {
+          "time": 32.6,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Иллюзия «разумной осторожности»"
+        },
+        {
+          "time": 37.16,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Соблазн пройти «малой кровью»"
+        },
+        {
+          "time": 45.76,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Ледяная трезвость Клаузевица"
+        },
+        {
+          "time": 50.04,
+          "src": "media/slides/ch02_008.webp",
+          "title": "В дело вступает чужая воля"
+        },
+        {
+          "time": 58.8,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Ответный удар и крах полумеры"
+        },
+        {
+          "time": 74.24,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Ведущая: ловушка полумер"
+        },
+        {
+          "time": 84.92,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Круг 4: ловушка «малой крови»"
+        },
+        {
+          "time": 97.58,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Мысленный эксперимент седьмой главы"
+        },
+        {
+          "time": 105.46,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Схватка двух борцов — столкновение воль"
+        },
+        {
+          "time": 112.33,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Спираль эскалации без тормозов"
+        },
+        {
+          "time": 118.14,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Цена первого ослабления хватки"
+        },
+        {
+          "time": 121.36,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Иллюзия филантропов о бескровной победе"
+        },
+        {
+          "time": 132.48,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Рассеивание иллюзии"
+        },
+        {
+          "time": 137.92,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Образ «абсолютной войны»"
+        },
+        {
+          "time": 144.78,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Резкий поворот: реальность ставит тормоза"
+        },
+        {
+          "time": 152.68,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Тормоза реальности: пространство, время и цель"
+        },
+        {
+          "time": 165.28,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Опасная подмена XX века: «тотальная война»"
+        },
+        {
+          "time": 180.5,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Абсолютная война как модель физика"
+        },
+        {
+          "time": 191.56,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Ведущая: не опасна ли предельная модель?"
+        },
+        {
+          "time": 203.66,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Круг 5: зачем нужна идеальная модель?"
+        },
+        {
+          "time": 212.38,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Опрокидывание привычных споров"
+        },
+        {
+          "time": 225.48,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Две живые силы, а не удар по мёртвой"
+        },
+        {
+          "time": 237.4,
+          "src": "media/slides/ch02_027.webp",
+          "title": "При пассивности война немыслима"
+        },
+        {
+          "time": 242.36,
+          "src": "media/slides/ch02_028.webp",
+          "title": "«Миролюбивый» завоеватель Наполеон"
+        },
+        {
+          "time": 251.56,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Выбор сопротивления против чужой воли"
+        },
+        {
+          "time": 261.8,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Капитуляция — не мир"
+        },
+        {
+          "time": 270.82,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Встреча двух живых воль"
+        },
+        {
+          "time": 274.82,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Почему война — не бухгалтерская задача"
+        },
+        {
+          "time": 288.38,
+          "src": "media/slides/ch02_033.webp",
+          "title": "Ведущая: конфликт воль в жизни"
+        },
+        {
+          "time": 296.14,
+          "src": "media/slides/ch02_034.webp",
+          "title": "Круг 6: две воли и пределы экономики"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c04_ch02_0",
+          "shortsCode": "Круг 4",
+          "time": 74.44,
+          "question": "Почему Клаузевиц начинает главу о войне и политике со слабого союзника — и как работает ловушка «малой крови»?",
+          "anchor": "Знакомая ловушка, правда? Мы так часто пытаемся решить трудную жизненную…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c05_ch02_1",
+          "shortsCode": "Круг 5",
+          "time": 191.76,
+          "question": "Зачем нужна «абсолютная война», если в реальности её никогда не бывает?",
+          "anchor": "Но тогда возникает законный вопрос. Если в реальной жизни «идеального»…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_ch02_2",
+          "shortsCode": "Круг 6",
+          "time": 288.58,
+          "question": "Почему война возможна только при желании обеих сторон — и почему она никогда не ведётся «чисто ради экономики»?",
+          "anchor": "Попробуем примерить это не только к истории государств, но и…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Грамматика войны и странное триединство",
+      "shortTitle": "Грамматика войны и странное триединство",
+      "duration": 288.14,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Знаменитая формула Клаузевица"
+        },
+        {
+          "time": 11.44,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Стёртая монета заезженной цитаты"
+        },
+        {
+          "time": 16.02,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Новая, более острая метафора"
+        },
+        {
+          "time": 23.62,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Грамматика войны: марши, огонь и манёвр"
+        },
+        {
+          "time": 33.88,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Логику задаёт только политика"
+        },
+        {
+          "time": 40.0,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Меч в руке разума"
+        },
+        {
+          "time": 48.28,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Разум управляет орудием"
+        },
+        {
+          "time": 53.42,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Катастрофа подмены местами"
+        },
+        {
+          "time": 59.4,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Средство вырывается из-под контроля"
+        },
+        {
+          "time": 67.1,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Машина насилия пожирает цель"
+        },
+        {
+          "time": 81.88,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Политика — не деспотичный законодатель"
+        },
+        {
+          "time": 87.72,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Музыкант и хрупкая скрипка"
+        },
+        {
+          "time": 97.84,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Ведущая: когда инструмент становится главнее цели"
+        },
+        {
+          "time": 112.7,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Круг 7: грамматика без собственной логики"
+        },
+        {
+          "time": 123.12,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Сердце всего трактата"
+        },
+        {
+          "time": 135.22,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Война-хамелеон"
+        },
+        {
+          "time": 142.72,
+          "src": "media/slides/ch03_017.webp",
+          "title": "«Странное триединство» трёх сил"
+        },
+        {
+          "time": 150.66,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Первая сила: слепая стихия и страсть"
+        },
+        {
+          "time": 160.72,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Вторая сила: игра случая и смелость"
+        },
+        {
+          "time": 168.76,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Третья сила: холодный рассудок политики"
+        },
+        {
+          "time": 173.96,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Народ, полководец и правительство"
+        },
+        {
+          "time": 184.54,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Как работает живая теория"
+        },
+        {
+          "time": 192.14,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Динамическое равновесие маятника"
+        },
+        {
+          "time": 208.6,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Крах однобокой теории"
+        },
+        {
+          "time": 224.6,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Граница между сферами жизни"
+        },
+        {
+          "time": 229.52,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Бизнес: рассудок и игра без стихии"
+        },
+        {
+          "time": 237.36,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Отсутствие первого магнита"
+        },
+        {
+          "time": 245.38,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Пробуждение первого магнита — вход в политику"
+        },
+        {
+          "time": 263.32,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Ведущая: мода на «войну на рынке»"
+        },
+        {
+          "time": 273.28,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Круг 8: равновесие триединства"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_ch03_0",
+          "shortsCode": "Круг 7",
+          "time": 98.04,
+          "question": "Что значит «у войны есть своя грамматика, но нет собственной логики» — и как средство подменяет цель?",
+          "anchor": "Подумайте, как часто в нашей собственной жизни происходит та же…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c08_ch03_1",
+          "shortsCode": "Круг 8",
+          "time": 263.52,
+          "question": "Что держит равновесие в «странном триединстве» (стихия — игра — разум) и где заканчивается бизнес и начинается политика?",
+          "anchor": "А ведь сегодня книжные полки забиты деловыми бестселлерами, которые обещают…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Крах «геометрии», щит из ударов и два Клаузевица",
+      "shortTitle": "Крах «геометрии», щит из ударов и два Клаузевица",
+      "duration": 285.65,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Век циркуля и линейки"
+        },
+        {
+          "time": 4.24,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Теоретики геометрии войны"
+        },
+        {
+          "time": 19.8,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Операционные треугольники на карте"
+        },
+        {
+          "time": 31.46,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Сарказм Клаузевица над схемами"
+        },
+        {
+          "time": 35.8,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Три смертельные ошибки геометрии"
+        },
+        {
+          "time": 41.02,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Ошибка первая: изменчивость всего"
+        },
+        {
+          "time": 46.76,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Ошибка вторая: забытый человеческий дух"
+        },
+        {
+          "time": 55.8,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Ошибка третья: живой противник напротив"
+        },
+        {
+          "time": 64.0,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Узкие границы мёртвых правил"
+        },
+        {
+          "time": 71.06,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Счёт как фундамент, а не догма"
+        },
+        {
+          "time": 74.54,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Численное превосходство на решающем участке"
+        },
+        {
+          "time": 82.69,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Фундамент для живого суждения"
+        },
+        {
+          "time": 87.84,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Ведущая: соблазн красивой формулы"
+        },
+        {
+          "time": 98.76,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Круг 9: крах геометрической теории"
+        },
+        {
+          "time": 109.1,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Спор о наступлении и обороне"
+        },
+        {
+          "time": 119.78,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Привычная интуиция: атака сильного"
+        },
+        {
+          "time": 125.6,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Парадокс: оборона сильнее наступления"
+        },
+        {
+          "time": 134.1,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Местность, крепости, народ и время"
+        },
+        {
+          "time": 146.52,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Время работает на обороняющегося"
+        },
+        {
+          "time": 157.98,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Оборона — не пассивное ожидание"
+        },
+        {
+          "time": 164.86,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Щит из искусно нанесённых ударов"
+        },
+        {
+          "time": 175.02,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Предел негативной цели"
+        },
+        {
+          "time": 181.72,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Контрнаступление Кутузова в 1812 году"
+        },
+        {
+          "time": 192.16,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Круг 10: щит из ударов и переход в"
+        },
+        {
+          "time": 207.32,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Переход во вторую часть книги — 1812 год"
+        },
+        {
+          "time": 220.36,
+          "src": "media/slides/ch04_026.webp",
+          "title": "31-летний майор прощается с 16-летним кронпринцем"
+        },
+        {
+          "time": 231.16,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Юношеский порыв без зрелых оговорок"
+        },
+        {
+          "time": 235.42,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Отвага и напор 1812 года"
+        },
+        {
+          "time": 245.88,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Суровый взгляд 1827 года на ранние тетради"
+        },
+        {
+          "time": 254.54,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Пересборка трактата вокруг политической цели"
+        },
+        {
+          "time": 265.46,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Ведущая: две фотографии одного ума"
+        },
+        {
+          "time": 273.28,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Круг 11: два разных Клаузевица в одной книге"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch04_0",
+          "shortsCode": "Круг 9",
+          "time": 88.04,
+          "question": "Почему «геометрическая теория» и культ численного превосходства терпят крах при встрече с живым противником?",
+          "anchor": "Почему же людей спустя двести лет снова и снова тянет…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c10_ch04_1",
+          "shortsCode": "Круг 10",
+          "time": 192.36,
+          "question": "Что сильнее — наступление или оборона, и почему «щит из искусно нанесённых ударов» не может быть конечной целью?",
+          "anchor": "И вот парадокс, который касается каждого из нас. Что сильнее…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_ch04_2",
+          "shortsCode": "Круг 11",
+          "time": 265.66,
+          "question": "Почему в одном файле живут два разных Клаузевица — зрелый философ «О войне» и молодой наставник принца 1812 года?",
+          "anchor": "Мы держим в руках редчайший документ — две фотографии одного…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Кульминация победы и парадокс резерва",
+      "shortTitle": "Кульминация победы и парадокс резерва",
+      "duration": 284.98,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Лето 1812 года на границе"
+        },
+        {
+          "time": 3.44,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Наполеон у переправы через Неман"
+        },
+        {
+          "time": 10.22,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Открытые просторы без крепостей"
+        },
+        {
+          "time": 14.46,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Смоленск, Бородино и путь к Москве"
+        },
+        {
+          "time": 22.64,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Иллюзия близкого триумфа"
+        },
+        {
+          "time": 26.76,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Взгляд Клаузевица из русского штаба"
+        },
+        {
+          "time": 37.08,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Тающая армия: от Немана до Бородина"
+        },
+        {
+          "time": 42.52,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Обратный путь через зимний Неман"
+        },
+        {
+          "time": 49.4,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Сломленный собственным наступлением"
+        },
+        {
+          "time": 56.36,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Закон кульминационного момента победы"
+        },
+        {
+          "time": 73.18,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Истощение растянутых коммуникаций"
+        },
+        {
+          "time": 82.06,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Рост сил отступающего на своей земле"
+        },
+        {
+          "time": 90.06,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Успех и опасность рука об руку"
+        },
+        {
+          "time": 99.76,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Иллюзия самоподдерживающегося успеха"
+        },
+        {
+          "time": 107.22,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Невидимая черта на вершине"
+        },
+        {
+          "time": 117.86,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Ведущая: кульминация в жизни и делах"
+        },
+        {
+          "time": 124.36,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Круг 12: опасность на пике успеха"
+        },
+        {
+          "time": 129.78,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Слом двух «незыблемых» правил"
+        },
+        {
+          "time": 153.4,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Секретность и быстрота"
+        },
+        {
+          "time": 164.34,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Ночной манёвр Фридриха Великого при Лигнице"
+        },
+        {
+          "time": 173.08,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Рассветный удар после обманных костров"
+        },
+        {
+          "time": 182.36,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Предел внезапности в большой стратегии"
+        },
+        {
+          "time": 189.9,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Почему огромную армию невозможно спрятать"
+        },
+        {
+          "time": 200.72,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Удар по идее «заначки» — стратегический резерв"
+        },
+        {
+          "time": 208.86,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Тактический резерв внутри боя — обязателен"
+        },
+        {
+          "time": 218.74,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Главный час кампании — смена закона"
+        },
+        {
+          "time": 227.26,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Вред стратегического резерва в решающий час"
+        },
+        {
+          "time": 235.74,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Все силы в решающей точке"
+        },
+        {
+          "time": 250.64,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Контраст тактики и стратегии"
+        },
+        {
+          "time": 256.72,
+          "src": "media/slides/ch05_030.webp",
+          "title": "Отказ от победы ради «на потом»"
+        },
+        {
+          "time": 265.98,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Ведущая: два противоположных правила"
+        },
+        {
+          "time": 271.2,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Круг 13: резерв и пределы внезапности"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c12_ch05_0",
+          "shortsCode": "Круг 12",
+          "time": 118.06,
+          "question": "Что такое «кульминационный момент победы» — и почему самый смертельный час наступает не в поражении, а на пике успеха?",
+          "anchor": "И это касается не только полководцев, но и бизнеса, карьеры…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_ch05_1",
+          "shortsCode": "Круг 13",
+          "time": 266.18,
+          "question": "Почему Клаузевиц называет «стратегический резерв» в решающий час вредным, а стратегическую внезапность — почти невозможной?",
+          "anchor": "Как же удержать в голове эти два противоположных правила одновременно?",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Военный гений: от «слабого света» к Большой Игре",
+      "shortTitle": "Военный гений: от «слабого света» к Большой Игре",
+      "duration": 309.0,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Неожиданный портрет военного гения"
+        },
+        {
+          "time": 9.5,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Ни вундеркинд, ни лихой рубака"
+        },
+        {
+          "time": 15.28,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Гармоничное сочетание способностей"
+        },
+        {
+          "time": 24.76,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Ночной штаб в разгар кампании"
+        },
+        {
+          "time": 28.38,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Три четверти — в облаках неопределённости"
+        },
+        {
+          "time": 40.58,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Противоречивые и ложные донесения"
+        },
+        {
+          "time": 52.54,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Оцепенение в темноте"
+        },
+        {
+          "time": 55.82,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Coup d'oeil — духовное око сквозь туман"
+        },
+        {
+          "time": 69.6,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Решимость взять ответственность на себя"
+        },
+        {
+          "time": 79.58,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Два вида мужества: физическое и моральное"
+        },
+        {
+          "time": 90.32,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Решимость устраняет муки сомнений"
+        },
+        {
+          "time": 100.64,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Ведущая: оцепенение перед ответственностью"
+        },
+        {
+          "time": 110.22,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Круг 14: духовное око и моральное мужество"
+        },
+        {
+          "time": 121.9,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Тонкое различение качеств характера"
+        },
+        {
+          "time": 129.44,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Твёрдость: выдержать резкий удар"
+        },
+        {
+          "time": 134.0,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Стойкость: выдержать долгий натиск"
+        },
+        {
+          "time": 138.96,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Уродливая разновидность — упрямство"
+        },
+        {
+          "time": 143.54,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Скала среди волн сомнений"
+        },
+        {
+          "time": 153.28,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Граница между твёрдостью и упрямством"
+        },
+        {
+          "time": 159.24,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Критерий: чувство противоречия вместо принципа"
+        },
+        {
+          "time": 175.36,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Защита цели против защиты самолюбия"
+        },
+        {
+          "time": 182.34,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Ведущая: как поймать себя на границе?"
+        },
+        {
+          "time": 187.68,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Круг 15: твёрдость, стойкость и упрямство"
+        },
+        {
+          "time": 198.08,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Четыре стихии войны"
+        },
+        {
+          "time": 210.66,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Романтический миф о «золотых воротах»"
+        },
+        {
+          "time": 216.88,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Опасность как долгая горькая микстура"
+        },
+        {
+          "time": 225.79,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Перекос одного качества в ядовитой стихии"
+        },
+        {
+          "time": 240.4,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Круг 16: равновесие в четырёх стихиях"
+        },
+        {
+          "time": 252.43,
+          "src": "media/slides/ch06_029.webp",
+          "title": "Неожиданное слово: игра"
+        },
+        {
+          "time": 263.52,
+          "src": "media/slides/ch06_030.webp",
+          "title": "Риск — незваный гость на войне"
+        },
+        {
+          "time": 273.0,
+          "src": "media/slides/ch06_031.webp",
+          "title": "Карточная игра с неизвестным раскладом"
+        },
+        {
+          "time": 283.36,
+          "src": "media/slides/ch06_032.webp",
+          "title": "Хрупкость зажатой серьёзности"
+        },
+        {
+          "time": 288.54,
+          "src": "media/slides/ch06_033.webp",
+          "title": "Высокая ставка Большой Игры"
+        },
+        {
+          "time": 294.62,
+          "src": "media/slides/ch06_034.webp",
+          "title": "Круг 17: чувство Большой Игры"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c14_ch06_0",
+          "shortsCode": "Круг 14",
+          "time": 100.84,
+          "question": "Что даёт coup d'oeil и почему решимость — это мужество перед ответственностью, а не перед пулями?",
+          "anchor": "Удивительно, как часто смелые в обычной жизни люди вдруг цепенеют…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c15_ch06_1",
+          "shortsCode": "Круг 15",
+          "time": 182.54,
+          "question": "В чём разница между твёрдостью и стойкостью — и где сила характера незаметно переходит в упрямство?",
+          "anchor": "Как поймать себя на этой границе в момент, когда все…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c16_ch06_2",
+          "shortsCode": "Круг 16",
+          "time": 240.6,
+          "question": "Как не сгореть в «ядовитой стихии» четырёх опасностей — и почему перекос в одно сильное качество разрушает субъекта?",
+          "anchor": "Как не сгореть в «ядовитой стихии» четырёх опасностей — и…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch06_3",
+          "shortsCode": "Круг 17",
+          "time": 294.82,
+          "question": "Почему «смертельная серьёзность» проигрывает, а игровой элемент (Big Game) оказывается условием выживания и победы?",
+          "anchor": "Почему же «смертельная серьёзность» так часто проигрывает, а игровой элемент…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Человек в форме: мир, присяга и внутренняя потеря управления",
+      "shortTitle": "Человек в форме: мир, присяга и внутренняя потеря управления",
+      "duration": 279.74,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Мир как привычная норма"
+        },
+        {
+          "time": 8.06,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Иная картина у Клаузевица"
+        },
+        {
+          "time": 15.48,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Непрерывная ткань политики и войны"
+        },
+        {
+          "time": 24.74,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Закон напряжения и пауз истории"
+        },
+        {
+          "time": 36.52,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Круг 18: мир и война в истории"
+        },
+        {
+          "time": 48.02,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Зачем люди идут в суровую службу?"
+        },
+        {
+          "time": 63.06,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Не страх палки и приказа"
+        },
+        {
+          "time": 68.48,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Личная гордость, патриотизм и энтузиазм"
+        },
+        {
+          "time": 79.48,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Чувство человеческого достоинства"
+        },
+        {
+          "time": 91.98,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Мелкая суета и бесконечный торг"
+        },
+        {
+          "time": 100.62,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Форма, присяга и проверка «на излом»"
+        },
+        {
+          "time": 111.0,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Водораздел: офицер присяги против наёмника"
+        },
+        {
+          "time": 120.46,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Круг 19: смысл формы и присяги"
+        },
+        {
+          "time": 137.92,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Скрытый конфликт внутри армии"
+        },
+        {
+          "time": 143.3,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Строгая вертикаль приказов"
+        },
+        {
+          "time": 147.32,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Машина, состоящая из живых индивидуальностей"
+        },
+        {
+          "time": 157.02,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Наставление кронпринцу: нельзя дёргать за ниточки"
+        },
+        {
+          "time": 167.1,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Люди, на которых можно положиться"
+        },
+        {
+          "time": 171.2,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Рождение принципа самостоятельности командиров"
+        },
+        {
+          "time": 183.12,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Общая цель и собственный замысел"
+        },
+        {
+          "time": 188.98,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Честно вложить силы в общую цель"
+        },
+        {
+          "time": 197.22,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Ведущая: винтик машины или субъект?"
+        },
+        {
+          "time": 203.82,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Круг 20: часть машины против субъекта"
+        },
+        {
+          "time": 213.74,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Самая страшная угроза командиру"
+        },
+        {
+          "time": 222.5,
+          "src": "media/slides/ch07_025.webp",
+          "title": "Внутренняя потеря управления"
+        },
+        {
+          "time": 235.06,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Незаметный шаг от беспокойства к панике"
+        },
+        {
+          "time": 241.98,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Поломка плана — не крах цели"
+        },
+        {
+          "time": 246.74,
+          "src": "media/slides/ch07_028.webp",
+          "title": "Пересборка плана при сохранении цели"
+        },
+        {
+          "time": 254.76,
+          "src": "media/slides/ch07_029.webp",
+          "title": "Бегство толпы при потере воли"
+        },
+        {
+          "time": 266.0,
+          "src": "media/slides/ch07_030.webp",
+          "title": "Круг 21: цепочка управления и внутренний стержень"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c18_ch07_0",
+          "shortsCode": "Круг 18",
+          "time": 36.72,
+          "question": "Война — нарушение мира или мир — перерыв между войнами?",
+          "anchor": "Эта мысль тревожит современного человека больше всего. Война — нарушение…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c19_ch07_1",
+          "shortsCode": "Круг 19",
+          "time": 120.66,
+          "question": "Почему люди добровольно идут в среду, где меньше денег, прав и комфорта — что дают форма, присяга и проверка себя «на излом»?",
+          "anchor": "Почему же люди добровольно идут в среду, где меньше денег…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c20_ch07_2",
+          "shortsCode": "Круг 20",
+          "time": 197.42,
+          "question": "Где проходит граница между исполнителем («частью машины») и субъектом с личным замыслом?",
+          "anchor": "Подумайте, как остро эта граница проходит через любую организацию и…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c21_ch07_3",
+          "shortsCode": "Круг 21",
+          "time": 266.2,
+          "question": "Что страшнее потери связи — и как «внутренняя потеря управления» разрушает цепочку «цель → замысел → решение → план → управление»?",
+          "anchor": "Что страшнее потери связи — и как «внутренняя потеря управления»…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Простота замысла и власть первого испуга",
+      "shortTitle": "Простота замысла и власть первого испуга",
+      "duration": 254.74,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Удар по любителям многоходовок"
+        },
+        {
+          "time": 11.52,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Отбрасывание лишней сложности"
+        },
+        {
+          "time": 25.98,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Хрупкость сложных планов"
+        },
+        {
+          "time": 33.02,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Каждое лишнее звено умножает риск"
+        },
+        {
+          "time": 44.02,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Обманчивая простота мастерства"
+        },
+        {
+          "time": 52.43,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Первый пример: битва при Лейтене (1757)"
+        },
+        {
+          "time": 64.71,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Сорок тысяч против вдвое большей армии"
+        },
+        {
+          "time": 74.11,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Косой боевой порядок Фридриха при Лейтене"
+        },
+        {
+          "time": 86.33,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Битва при Гранике: ошибка персидской конницы"
+        },
+        {
+          "time": 98.07,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Диагональный удар Александра Македонского"
+        },
+        {
+          "time": 106.87,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Ведущая: любовь к сложным многоходовкам"
+        },
+        {
+          "time": 114.33,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Круг 22: сила простого замысла"
+        },
+        {
+          "time": 125.87,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Коварство психики в первые минуты кризиса"
+        },
+        {
+          "time": 133.81,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Склонность верить в худшее"
+        },
+        {
+          "time": 141.45,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Толпа преувеличивает опасность"
+        },
+        {
+          "time": 148.97,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Паралич от первичных впечатлений"
+        },
+        {
+          "time": 155.81,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Февраль 1807: Прейсиш-Эйлау"
+        },
+        {
+          "time": 163.67,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Снежная буря и равное истощение"
+        },
+        {
+          "time": 172.99,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Наполеон на пределе, но Беннигсен отступает"
+        },
+        {
+          "time": 188.37,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Декабрь 1805: битва при Аустерлице"
+        },
+        {
+          "time": 196.97,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Психологическое смещение союзников"
+        },
+        {
+          "time": 213.89,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Удар Наполеона и маршала Сульта на высоты"
+        },
+        {
+          "time": 225.91,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Слом центра и полная свобода действий"
+        },
+        {
+          "time": 233.35,
+          "src": "media/slides/ch08_024.webp",
+          "title": "Ведущая: страх смотреть в центр проблемы"
+        },
+        {
+          "time": 243.75,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Круг 23: первичные впечатления и смещение"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c22_ch08_0",
+          "shortsCode": "Круг 22",
+          "time": 107.07,
+          "question": "Почему многоходовки разваливаются в реальности, а побеждает простой замысел и умение лишить противника главного козыря (Лейтен и Граник)?",
+          "anchor": "Почему же в обычной жизни мы так обожаем переусложнённые многоходовые…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c23_ch08_1",
+          "shortsCode": "Круг 23",
+          "time": 233.55,
+          "question": "Как власть первичных впечатлений и «психологическое смещение» ломают командира в решающий час (Прейсиш-Эйлау и Аустерлиц)?",
+          "anchor": "Как часто мы сами отступаем за шаг до перелома или…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Прорыв стихии: партизанская война и суд критиков",
+      "shortTitle": "Прорыв стихии: партизанская война и суд критиков",
+      "duration": 250.28,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Штамп о прусском генерале и ровных каре"
+        },
+        {
+          "time": 13.44,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Раздел «Партизанская война» ломает штамп"
+        },
+        {
+          "time": 22.82,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Прорыв стихии из формальных границ"
+        },
+        {
+          "time": 38.68,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Пять жёстких условий народной войны"
+        },
+        {
+          "time": 52.94,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Обширные леса, горы и стойкий характер народа"
+        },
+        {
+          "time": 62.06,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Не таран, а испарение воды"
+        },
+        {
+          "time": 72.1,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Медленный тлеющий огонь в лесу"
+        },
+        {
+          "time": 79.04,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Подтачивать скорлупу, а не колоть орех"
+        },
+        {
+          "time": 86.54,
+          "src": "media/slides/ch09_009.webp",
+          "title": "«Облачное», туманное состояние партизан"
+        },
+        {
+          "time": 99.84,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Вызов историков конца XX века"
+        },
+        {
+          "time": 108.44,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Тезис о войне как явлении культуры"
+        },
+        {
+          "time": 115.3,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Спор о конце тринитарной войны"
+        },
+        {
+          "time": 127.78,
+          "src": "media/slides/ch09_013.webp",
+          "title": "«Новые войны» сетевых конфликтов"
+        },
+        {
+          "time": 135.76,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Круг 24: жив ли Клаузевиц в эпоху «новых"
+        },
+        {
+          "time": 153.82,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Суд Бэзила Лиддел Гарта"
+        },
+        {
+          "time": 161.54,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Окопный тупик Вердена и Соммы"
+        },
+        {
+          "time": 169.16,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Обвинение: «злой гений военной мысли»"
+        },
+        {
+          "time": 175.72,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Стратегия непрямых действий и Сунь-цзы"
+        },
+        {
+          "time": 187.84,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Анатомический атлас и плохие хирурги"
+        },
+        {
+          "time": 199.58,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Подлинная оговорка в седьмой главе"
+        },
+        {
+          "time": 218.56,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Вечный спор двух школ стратегии"
+        },
+        {
+          "time": 233.84,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Ведущая: хитрость или готовность к схватке?"
+        },
+        {
+          "time": 238.32,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Круг 25: Клаузевиц против Лиддел Гарта и Сунь-цзы"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c24_ch09_0",
+          "shortsCode": "Круг 24",
+          "time": 135.96,
+          "question": "Умер ли Клаузевиц в эпоху «новых войн» без государств — и зачем прусский генерал сам сформулировал пять законов партизанской войны?",
+          "anchor": "И вот вопрос, который сегодня звучит острее, чем когда-либо. Умер…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c25_ch09_1",
+          "shortsCode": "Круг 25",
+          "time": 234.04,
+          "question": "Прав ли сильнейший оппонент Клаузевица — Бэзил Лиддел Гарт («Стратегия непрямых действий») и антипод Сунь-цзы?",
+          "anchor": "Кто же ближе к правде в этом великом споре двух…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Судьба трактата и неразрешимая цена силы",
+      "shortTitle": "Судьба трактата и неразрешимая цена силы",
+      "duration": 282.52,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Посмертный детектив книги «О войне»"
+        },
+        {
+          "time": 4.88,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Триумф книги в Пруссии XIX века"
+        },
+        {
+          "time": 16.98,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Штудирование трактата с карандашом (1915)"
+        },
+        {
+          "time": 28.68,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Труды «русского Клаузевица» (1920–1930-е)"
+        },
+        {
+          "time": 36.7,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Февраль 1946: росчерк пера и ссылка в архив"
+        },
+        {
+          "time": 55.14,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Возвращение Клаузевица в военные уставы"
+        },
+        {
+          "time": 66.92,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Круг 26: парадокс посмертной славы"
+        },
+        {
+          "time": 86.26,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Ледяной сквозняк нравственных умолчаний"
+        },
+        {
+          "time": 93.24,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Отсутствие голоса мирных людей"
+        },
+        {
+          "time": 98.52,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Нет нравственного суда над самой целью"
+        },
+        {
+          "time": 111.76,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Личный выбор чести в 1812 году"
+        },
+        {
+          "time": 120.58,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Круг 27: молчание о преступной цели"
+        },
+        {
+          "time": 136.96,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Разлом внутри характера полководца"
+        },
+        {
+          "time": 142.24,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Маршал Массена при обороне Генуи"
+        },
+        {
+          "time": 158.36,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Строгость, граничащая с жестокостью"
+        },
+        {
+          "time": 162.7,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Романтические стихи и письмо с Березины"
+        },
+        {
+          "time": 173.88,
+          "src": "media/slides/ch10_017.webp",
+          "title": "У заснеженной Березины — цена огрубевших чувств"
+        },
+        {
+          "time": 181.42,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Круг 28: развилка силы и гуманизма"
+        },
+        {
+          "time": 196.4,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Последние страницы книги"
+        },
+        {
+          "time": 200.0,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Рассказ Шарнхорста об обороне Менена (1794)"
+        },
+        {
+          "time": 212.98,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Генерал Хаммерштейн в кольце у Менена"
+        },
+        {
+          "time": 221.76,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Ночной прорыв из окружения"
+        },
+        {
+          "time": 229.14,
+          "src": "media/slides/ch10_023.webp",
+          "title": "До последней минуты нельзя сомневаться"
+        },
+        {
+          "time": 238.62,
+          "src": "media/slides/ch10_024.webp",
+          "title": "Прощальное благословение юному кронпринцу"
+        },
+        {
+          "time": 247.94,
+          "src": "media/slides/ch10_025.webp",
+          "title": "Обещание «сияющей славы»"
+        },
+        {
+          "time": 266.82,
+          "src": "media/slides/ch10_026.webp",
+          "title": "Круг 29: что выигрывает идущий до конца?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c26_ch10_0",
+          "shortsCode": "Круг 26",
+          "time": 67.12,
+          "question": "Как одного и того же Клаузевица подняли на знамя Ленин и прусские генералы — и прав ли был Сталин в 1946 году, списав его в «мануфактурный период»?",
+          "anchor": "Как же так вышло? Как одного и того же Клаузевица…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c27_ch10_1",
+          "shortsCode": "Круг 27",
+          "time": 120.78,
+          "question": "О чём молчит Клаузевиц: что делать с его «хирургической» логикой, если сама политическая цель преступна или безумна?",
+          "anchor": "И здесь встаёт самый тяжёлый вопрос всей книги. О чём…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c28_ch10_2",
+          "shortsCode": "Круг 28",
+          "time": 181.62,
+          "question": "Как уживаются в одном человеке «строгость, граничащая с жестокостью» и «чувство человеческого достоинства» — неразрешимая развилка силы и гуманизма?",
+          "anchor": "Как уживаются в одном человеке «строгость, граничащая с жестокостью» и…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c29_ch10_3",
+          "shortsCode": "Круг 29",
+          "time": 267.02,
+          "question": "Зеркальный переворот финала: почему трактат о трении и трагедии заканчивается обещанием «сияющей славы» — и что выигрывает тот, кто идёт до конца?",
+          "anchor": "Почему же трактат о трении и трагедии заканчивается обещанием «сияющей…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. После книги",
+      "shortTitle": "После книги",
+      "duration": 343.25,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Закрытая книга: взгляд на самих себя"
+        },
+        {
+          "time": 14.12,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Что книга сделала с читателем?"
+        },
+        {
+          "time": 19.32,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Суровый договор с читателем"
+        },
+        {
+          "time": 32.66,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Разные ожидания читателей"
+        },
+        {
+          "time": 46.76,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Лишение уютных иллюзий на пороге"
+        },
+        {
+          "time": 51.56,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Круг 30: договор на входе"
+        },
+        {
+          "time": 64.42,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Мучительно тяжёлое чтение"
+        },
+        {
+          "time": 83.4,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Тяжесть «кантовского кирпича»"
+        },
+        {
+          "time": 91.68,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Чтение как испытание воли"
+        },
+        {
+          "time": 100.98,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Круг 31: входной фильтр тяжёлого текста"
+        },
+        {
+          "time": 114.68,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Внутренняя тревога читателя"
+        },
+        {
+          "time": 125.42,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Снятие удобной отговорки о гении"
+        },
+        {
+          "time": 135.26,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Доступно каждому ясному уму"
+        },
+        {
+          "time": 147.54,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Встреча с собственной ответственностью"
+        },
+        {
+          "time": 153.58,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Страх бессилия разума перед стихией"
+        },
+        {
+          "time": 168.84,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Круг 32: два глубинных страха читателя"
+        },
+        {
+          "time": 180.8,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Три защиты читателя"
+        },
+        {
+          "time": 202.54,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Шоковая фраза и человек в воде"
+        },
+        {
+          "time": 216.8,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Круг 33: взлом защит читателя"
+        },
+        {
+          "time": 227.56,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Клаузевиц за пределами армии"
+        },
+        {
+          "time": 235.98,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Клаузевиц в совете директоров"
+        },
+        {
+          "time": 245.38,
+          "src": "media/slides/ch11_022.webp",
+          "title": "«Туман войны» в компьютерных стратегиях"
+        },
+        {
+          "time": 251.1,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Что исчезает при клике мыши"
+        },
+        {
+          "time": 260.1,
+          "src": "media/slides/ch11_024.webp",
+          "title": "Круг 34: что теряется в бизнесе и играх"
+        },
+        {
+          "time": 274.2,
+          "src": "media/slides/ch11_025.webp",
+          "title": "Скрытая идея всей книги"
+        },
+        {
+          "time": 285.26,
+          "src": "media/slides/ch11_026.webp",
+          "title": "Отказ от субъектности под видом благоразумия"
+        },
+        {
+          "time": 298.36,
+          "src": "media/slides/ch11_027.webp",
+          "title": "Чужая воля или собственный испуг"
+        },
+        {
+          "time": 309.4,
+          "src": "media/slides/ch11_028.webp",
+          "title": "Завтрашний план в тумане без гарантий"
+        },
+        {
+          "time": 318.74,
+          "src": "media/slides/ch11_029.webp",
+          "title": "Шаг в сопротивляющуюся среду"
+        },
+        {
+          "time": 329.7,
+          "src": "media/slides/ch11_030.webp",
+          "title": "Ведущая: когда сгорают все инструкции"
+        },
+        {
+          "time": 338.8,
+          "src": "media/slides/ch11_031.webp",
+          "title": "Круг 35: финал — воля и ясность"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c30_ch11_0",
+          "shortsCode": "Круг 30",
+          "time": 51.76,
+          "question": "О чём книга договорилась с нами на входе — и почему мы соглашаемся слушать военного теоретика о собственной жизни?",
+          "anchor": "О чём же книга на самом деле договорилась с нами…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c31_ch11_1",
+          "shortsCode": "Круг 31",
+          "time": 101.18,
+          "question": "Почему в книге нет «подушки горя», а почти половина читателей называет её нечитаемым «кирпичом» — дефект стиля или входной фильтр?",
+          "anchor": "Почему в книге нет «подушки горя», а почти половина читателей…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c32_ch11_2",
+          "shortsCode": "Круг 32",
+          "time": 169.04,
+          "question": "Чего читатель на самом деле боится за себя у Клаузевица — страх «внутренней потери управления» и бессилия разума?",
+          "anchor": "Чего читатель на самом деле боится за себя у Клаузевица…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c33_ch11_3",
+          "shortsCode": "Круг 33",
+          "time": 217.0,
+          "question": "Как фраза «добродушие пагубно» и образ «движения под водой» взламывают три реальные защиты читателя?",
+          "anchor": "Как фраза «добродушие пагубно» и образ «движения под водой» взламывают…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c34_ch11_4",
+          "shortsCode": "Круг 34",
+          "time": 260.3,
+          "question": "Клаузевиц в совете директоров и в компьютерных стратегиях: что «Маркетинговые войны» и «туман войны» в играх берут у него — и что безвозвратно теряют?",
+          "anchor": "Клаузевиц в совете директоров и в компьютерных стратегиях: что «Маркетинговые…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c35_ch11_5",
+          "shortsCode": "Круг 35",
+          "time": 329.9,
+          "question": "Скрытая идея книги и современная индустрия «бумажных фреймворков»: что остаётся, когда сгорают все инструкции?",
+          "anchor": "Что же остаётся человеку в мире современной индустрии «бумажных фреймворков»…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
