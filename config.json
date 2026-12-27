@@ -186,10 +186,63 @@
           "time": 183.56,
           "question": "Почему книга называется «Принципы ведения войны», если в конце она объявляет сами принципы элементарными?",
           "anchor": "Давайте остановимся уже на самой обложке. Название обещает чёткий свод…",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 132.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.48,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.95,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.43,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.9,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.38,
+                "src": "media/short_decks/c01/s06.webp",
+                "depth": "media/short_decks/c01/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.85,
+                "src": "media/short_decks/c01/s07.webp",
+                "depth": "media/short_decks/c01/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_ch00_1",
@@ -197,10 +250,57 @@
           "time": 262.16,
           "question": "Почему Клаузевиц первым спросил «Что такое война?», а не «как воевать» — и как человек без великих побед стал главным теоретиком?",
           "anchor": "Вот здесь и возникает загадка, мимо которой невозможно пройти. Почему…",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 142.34,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.06,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.11,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.17,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.23,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 120.28,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -396,10 +496,69 @@
           "time": 244.94,
           "question": "Почему война — это «движение под водой», а не чертёж на бумаге?",
           "anchor": "И вот главный вопрос, который рождается из этой сцены с…",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 129.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.94,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.88,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.81,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.75,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.69,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.62,
+                "src": "media/short_decks/c03/s07.webp",
+                "depth": "media/short_decks/c03/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.56,
+                "src": "media/short_decks/c03/s08.webp",
+                "depth": "media/short_decks/c03/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -590,10 +749,63 @@
           "time": 74.44,
           "question": "Почему Клаузевиц начинает главу о войне и политике со слабого союзника — и как работает ловушка «малой крови»?",
           "anchor": "Знакомая ловушка, правда? Мы так часто пытаемся решить трудную жизненную…",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 134.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.74,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.49,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.23,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.98,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.72,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.47,
+                "src": "media/short_decks/c04/s07.webp",
+                "depth": "media/short_decks/c04/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c05_ch02_1",
@@ -601,10 +813,57 @@
           "time": 191.76,
           "question": "Зачем нужна «абсолютная война», если в реальности её никогда не бывает?",
           "anchor": "Но тогда возникает законный вопрос. Если в реальной жизни «идеального»…",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 127.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.62,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.24,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.86,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.49,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.11,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c06_ch02_2",
@@ -612,10 +871,63 @@
           "time": 288.58,
           "question": "Почему война возможна только при желании обеих сторон — и почему она никогда не ведётся «чисто ради экономики»?",
           "anchor": "Попробуем примерить это не только к истории государств, но и…",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 140.41,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.63,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.26,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.89,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.52,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.15,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.78,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -786,10 +1098,63 @@
           "time": 98.04,
           "question": "Что значит «у войны есть своя грамматика, но нет собственной логики» — и как средство подменяет цель?",
           "anchor": "Подумайте, как часто в нашей собственной жизни происходит та же…",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.86,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.71,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.57,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.43,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.29,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.14,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c08_ch03_1",
@@ -797,10 +1162,63 @@
           "time": 263.52,
           "question": "Что держит равновесие в «странном триединстве» (стихия — игра — разум) и где заканчивается бизнес и начинается политика?",
           "anchor": "А ведь сегодня книжные полки забиты деловыми бестселлерами, которые обещают…",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 126.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.65,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.29,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.94,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.59,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.24,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.88,
+                "src": "media/short_decks/c08/s07.webp",
+                "depth": "media/short_decks/c08/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -981,10 +1399,63 @@
           "time": 88.04,
           "question": "Почему «геометрическая теория» и культ численного превосходства терпят крах при встрече с живым противником?",
           "anchor": "Почему же людей спустя двести лет снова и снова тянет…",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 123.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.23,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.46,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.69,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.91,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.14,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.37,
+                "src": "media/short_decks/c09/s07.webp",
+                "depth": "media/short_decks/c09/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c10_ch04_1",
@@ -992,10 +1463,63 @@
           "time": 192.36,
           "question": "Что сильнее — наступление или оборона, и почему «щит из искусно нанесённых ударов» не может быть конечной целью?",
           "anchor": "И вот парадокс, который касается каждого из нас. Что сильнее…",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 126.04,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.58,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.15,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.73,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.31,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.89,
+                "src": "media/short_decks/c10/s06.webp",
+                "depth": "media/short_decks/c10/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.46,
+                "src": "media/short_decks/c10/s07.webp",
+                "depth": "media/short_decks/c10/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c11_ch04_2",
@@ -1003,10 +1527,63 @@
           "time": 265.66,
           "question": "Почему в одном файле живут два разных Клаузевица — зрелый философ «О войне» и молодой наставник принца 1812 года?",
           "anchor": "Мы держим в руках редчайший документ — две фотографии одного…",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 119.7,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.67,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.34,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.01,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.69,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.36,
+                "src": "media/short_decks/c11/s06.webp",
+                "depth": "media/short_decks/c11/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.03,
+                "src": "media/short_decks/c11/s07.webp",
+                "depth": "media/short_decks/c11/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1187,10 +1764,63 @@
           "time": 118.06,
           "question": "Что такое «кульминационный момент победы» — и почему самый смертельный час наступает не в поражении, а на пике успеха?",
           "anchor": "И это касается не только полководцев, но и бизнеса, карьеры…",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 131.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.39,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.78,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.17,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.56,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.95,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.34,
+                "src": "media/short_decks/c12/s07.webp",
+                "depth": "media/short_decks/c12/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c13_ch05_1",
@@ -1198,10 +1828,63 @@
           "time": 266.18,
           "question": "Почему Клаузевиц называет «стратегический резерв» в решающий час вредным, а стратегическую внезапность — почти невозможной?",
           "anchor": "Как же удержать в голове эти два противоположных правила одновременно?",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 115.66,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.09,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.19,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.28,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.38,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.47,
+                "src": "media/short_decks/c13/s06.webp",
+                "depth": "media/short_decks/c13/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.57,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1392,10 +2075,69 @@
           "time": 100.84,
           "question": "Что даёт coup d'oeil и почему решимость — это мужество перед ответственностью, а не перед пулями?",
           "anchor": "Удивительно, как часто смелые в обычной жизни люди вдруг цепенеют…",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 120.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.87,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.73,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.6,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.47,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.33,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.2,
+                "src": "media/short_decks/c14/s07.webp",
+                "depth": "media/short_decks/c14/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.06,
+                "src": "media/short_decks/c14/s08.webp",
+                "depth": "media/short_decks/c14/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_ch06_1",
@@ -1403,10 +2145,63 @@
           "time": 182.54,
           "question": "В чём разница между твёрдостью и стойкостью — и где сила характера незаметно переходит в упрямство?",
           "anchor": "Как поймать себя на этой границе в момент, когда все…",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 138.32,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.33,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.66,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.99,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.33,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.66,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 119.99,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c16_ch06_2",
@@ -1414,10 +2209,69 @@
           "time": 240.6,
           "question": "Как не сгореть в «ядовитой стихии» четырёх опасностей — и почему перекос в одно сильное качество разрушает субъекта?",
           "anchor": "Как не сгореть в «ядовитой стихии» четырёх опасностей — и…",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 131.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.17,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.33,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.5,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.67,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.83,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.0,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.16,
+                "src": "media/short_decks/c16/s08.webp",
+                "depth": "media/short_decks/c16/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_ch06_3",
@@ -1425,10 +2279,63 @@
           "time": 294.82,
           "question": "Почему «смертельная серьёзность» проигрывает, а игровой элемент (Big Game) оказывается условием выживания и победы?",
           "anchor": "Почему же «смертельная серьёзность» так часто проигрывает, а игровой элемент…",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 134.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.74,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.49,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.23,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.98,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.72,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.47,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1599,10 +2506,57 @@
           "time": 36.72,
           "question": "Война — нарушение мира или мир — перерыв между войнами?",
           "anchor": "Эта мысль тревожит современного человека больше всего. Война — нарушение…",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 108.41,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.4,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.8,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.2,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.61,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.01,
+                "src": "media/short_decks/c18/s06.webp",
+                "depth": "media/short_decks/c18/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c19_ch07_1",
@@ -1610,10 +2564,57 @@
           "time": 120.66,
           "question": "Почему люди добровольно идут в среду, где меньше денег, прав и комфорта — что дают форма, присяга и проверка себя «на излом»?",
           "anchor": "Почему же люди добровольно идут в среду, где меньше денег…",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 138.76,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 31.46,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.92,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.38,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.84,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.3,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c20_ch07_2",
@@ -1621,10 +2622,63 @@
           "time": 197.42,
           "question": "Где проходит граница между исполнителем («частью машины») и субъектом с личным замыслом?",
           "anchor": "Подумайте, как остро эта граница проходит через любую организацию и…",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 134.82,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.83,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.66,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.49,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.33,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.16,
+                "src": "media/short_decks/c20/s06.webp",
+                "depth": "media/short_decks/c20/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.99,
+                "src": "media/short_decks/c20/s07.webp",
+                "depth": "media/short_decks/c20/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c21_ch07_3",
@@ -1632,10 +2686,63 @@
           "time": 266.2,
           "question": "Что страшнее потери связи — и как «внутренняя потеря управления» разрушает цепочку «цель → замысел → решение → план → управление»?",
           "anchor": "Что страшнее потери связи — и как «внутренняя потеря управления»…",
-          "shortSrc": "media/shorts/circle_21.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 96.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 9.61,
+                "src": "media/short_decks/c21/s01.webp",
+                "depth": "media/short_decks/c21/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.96,
+                "src": "media/short_decks/c21/s02.webp",
+                "depth": "media/short_decks/c21/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.32,
+                "src": "media/short_decks/c21/s03.webp",
+                "depth": "media/short_decks/c21/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.67,
+                "src": "media/short_decks/c21/s04.webp",
+                "depth": "media/short_decks/c21/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.02,
+                "src": "media/short_decks/c21/s05.webp",
+                "depth": "media/short_decks/c21/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.37,
+                "src": "media/short_decks/c21/s06.webp",
+                "depth": "media/short_decks/c21/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.73,
+                "src": "media/short_decks/c21/s07.webp",
+                "depth": "media/short_decks/c21/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1781,10 +2888,63 @@
           "time": 107.07,
           "question": "Почему многоходовки разваливаются в реальности, а побеждает простой замысел и умение лишить противника главного козыря (Лейтен и Граник)?",
           "anchor": "Почему же в обычной жизни мы так обожаем переусложнённые многоходовые…",
-          "shortSrc": "media/shorts/circle_22.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 138.81,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.4,
+                "src": "media/short_decks/c22/s02.webp",
+                "depth": "media/short_decks/c22/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.8,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.2,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.61,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.01,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 120.41,
+                "src": "media/short_decks/c22/s07.webp",
+                "depth": "media/short_decks/c22/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c23_ch08_1",
@@ -1792,10 +2952,81 @@
           "time": 233.55,
           "question": "Как власть первичных впечатлений и «психологическое смещение» ломают командира в решающий час (Прейсиш-Эйлау и Аустерлиц)?",
           "anchor": "Как часто мы сами отступаем за шаг до перелома или…",
-          "shortSrc": "media/shorts/circle_23.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 127.34,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c23/s01.webp",
+                "depth": "media/short_decks/c23/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.73,
+                "src": "media/short_decks/c23/s02.webp",
+                "depth": "media/short_decks/c23/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.47,
+                "src": "media/short_decks/c23/s03.webp",
+                "depth": "media/short_decks/c23/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.2,
+                "src": "media/short_decks/c23/s04.webp",
+                "depth": "media/short_decks/c23/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.94,
+                "src": "media/short_decks/c23/s05.webp",
+                "depth": "media/short_decks/c23/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.67,
+                "src": "media/short_decks/c23/s06.webp",
+                "depth": "media/short_decks/c23/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.4,
+                "src": "media/short_decks/c23/s07.webp",
+                "depth": "media/short_decks/c23/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.14,
+                "src": "media/short_decks/c23/s08.webp",
+                "depth": "media/short_decks/c23/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.87,
+                "src": "media/short_decks/c23/s09.webp",
+                "depth": "media/short_decks/c23/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 115.61,
+                "src": "media/short_decks/c23/s10.webp",
+                "depth": "media/short_decks/c23/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1931,10 +3162,63 @@
           "time": 135.96,
           "question": "Умер ли Клаузевиц в эпоху «новых войн» без государств — и зачем прусский генерал сам сформулировал пять законов партизанской войны?",
           "anchor": "И вот вопрос, который сегодня звучит острее, чем когда-либо. Умер…",
-          "shortSrc": "media/shorts/circle_24.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 122.28,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c24/s01.webp",
+                "depth": "media/short_decks/c24/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.04,
+                "src": "media/short_decks/c24/s02.webp",
+                "depth": "media/short_decks/c24/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.08,
+                "src": "media/short_decks/c24/s03.webp",
+                "depth": "media/short_decks/c24/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.12,
+                "src": "media/short_decks/c24/s04.webp",
+                "depth": "media/short_decks/c24/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.16,
+                "src": "media/short_decks/c24/s05.webp",
+                "depth": "media/short_decks/c24/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.2,
+                "src": "media/short_decks/c24/s06.webp",
+                "depth": "media/short_decks/c24/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.24,
+                "src": "media/short_decks/c24/s07.webp",
+                "depth": "media/short_decks/c24/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c25_ch09_1",
@@ -1942,10 +3226,69 @@
           "time": 234.04,
           "question": "Прав ли сильнейший оппонент Клаузевица — Бэзил Лиддел Гарт («Стратегия непрямых действий») и антипод Сунь-цзы?",
           "anchor": "Кто же ближе к правде в этом великом споре двух…",
-          "shortSrc": "media/shorts/circle_25.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 122.49,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c25/s01.webp",
+                "depth": "media/short_decks/c25/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.06,
+                "src": "media/short_decks/c25/s02.webp",
+                "depth": "media/short_decks/c25/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.12,
+                "src": "media/short_decks/c25/s03.webp",
+                "depth": "media/short_decks/c25/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.18,
+                "src": "media/short_decks/c25/s04.webp",
+                "depth": "media/short_decks/c25/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.25,
+                "src": "media/short_decks/c25/s05.webp",
+                "depth": "media/short_decks/c25/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.31,
+                "src": "media/short_decks/c25/s06.webp",
+                "depth": "media/short_decks/c25/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.37,
+                "src": "media/short_decks/c25/s07.webp",
+                "depth": "media/short_decks/c25/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.43,
+                "src": "media/short_decks/c25/s08.webp",
+                "depth": "media/short_decks/c25/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2096,10 +3439,63 @@
           "time": 67.12,
           "question": "Как одного и того же Клаузевица подняли на знамя Ленин и прусские генералы — и прав ли был Сталин в 1946 году, списав его в «мануфактурный период»?",
           "anchor": "Как же так вышло? Как одного и того же Клаузевица…",
-          "shortSrc": "media/shorts/circle_26.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 107.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c26/s01.webp",
+                "depth": "media/short_decks/c26/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.89,
+                "src": "media/short_decks/c26/s02.webp",
+                "depth": "media/short_decks/c26/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.77,
+                "src": "media/short_decks/c26/s03.webp",
+                "depth": "media/short_decks/c26/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.66,
+                "src": "media/short_decks/c26/s04.webp",
+                "depth": "media/short_decks/c26/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.55,
+                "src": "media/short_decks/c26/s05.webp",
+                "depth": "media/short_decks/c26/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.44,
+                "src": "media/short_decks/c26/s06.webp",
+                "depth": "media/short_decks/c26/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.32,
+                "src": "media/short_decks/c26/s07.webp",
+                "depth": "media/short_decks/c26/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c27_ch10_1",
@@ -2107,10 +3503,63 @@
           "time": 120.78,
           "question": "О чём молчит Клаузевиц: что делать с его «хирургической» логикой, если сама политическая цель преступна или безумна?",
           "anchor": "И здесь встаёт самый тяжёлый вопрос всей книги. О чём…",
-          "shortSrc": "media/shorts/circle_27.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 125.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c27/s01.webp",
+                "depth": "media/short_decks/c27/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.44,
+                "src": "media/short_decks/c27/s02.webp",
+                "depth": "media/short_decks/c27/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.88,
+                "src": "media/short_decks/c27/s03.webp",
+                "depth": "media/short_decks/c27/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.32,
+                "src": "media/short_decks/c27/s04.webp",
+                "depth": "media/short_decks/c27/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.77,
+                "src": "media/short_decks/c27/s05.webp",
+                "depth": "media/short_decks/c27/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.21,
+                "src": "media/short_decks/c27/s06.webp",
+                "depth": "media/short_decks/c27/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.65,
+                "src": "media/short_decks/c27/s07.webp",
+                "depth": "media/short_decks/c27/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c28_ch10_2",
@@ -2118,10 +3567,63 @@
           "time": 181.62,
           "question": "Как уживаются в одном человеке «строгость, граничащая с жестокостью» и «чувство человеческого достоинства» — неразрешимая развилка силы и гуманизма?",
           "anchor": "Как уживаются в одном человеке «строгость, граничащая с жестокостью» и…",
-          "shortSrc": "media/shorts/circle_28.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c28/audio.m4a",
+            "duration": 141.18,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c28/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c28/s01.webp",
+                "depth": "media/short_decks/c28/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.74,
+                "src": "media/short_decks/c28/s02.webp",
+                "depth": "media/short_decks/c28/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.48,
+                "src": "media/short_decks/c28/s03.webp",
+                "depth": "media/short_decks/c28/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.22,
+                "src": "media/short_decks/c28/s04.webp",
+                "depth": "media/short_decks/c28/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.96,
+                "src": "media/short_decks/c28/s05.webp",
+                "depth": "media/short_decks/c28/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.7,
+                "src": "media/short_decks/c28/s06.webp",
+                "depth": "media/short_decks/c28/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 122.44,
+                "src": "media/short_decks/c28/s07.webp",
+                "depth": "media/short_decks/c28/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c29_ch10_3",
@@ -2129,10 +3631,69 @@
           "time": 267.02,
           "question": "Зеркальный переворот финала: почему трактат о трении и трагедии заканчивается обещанием «сияющей славы» — и что выигрывает тот, кто идёт до конца?",
           "anchor": "Почему же трактат о трении и трагедии заканчивается обещанием «сияющей…",
-          "shortSrc": "media/shorts/circle_29.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c29/audio.m4a",
+            "duration": 106.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c29/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c29/s01.webp",
+                "depth": "media/short_decks/c29/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.12,
+                "src": "media/short_decks/c29/s02.webp",
+                "depth": "media/short_decks/c29/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.23,
+                "src": "media/short_decks/c29/s03.webp",
+                "depth": "media/short_decks/c29/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.35,
+                "src": "media/short_decks/c29/s04.webp",
+                "depth": "media/short_decks/c29/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.47,
+                "src": "media/short_decks/c29/s05.webp",
+                "depth": "media/short_decks/c29/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.58,
+                "src": "media/short_decks/c29/s06.webp",
+                "depth": "media/short_decks/c29/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.7,
+                "src": "media/short_decks/c29/s07.webp",
+                "depth": "media/short_decks/c29/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.81,
+                "src": "media/short_decks/c29/s08.webp",
+                "depth": "media/short_decks/c29/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2308,10 +3869,57 @@
           "time": 51.76,
           "question": "О чём книга договорилась с нами на входе — и почему мы соглашаемся слушать военного теоретика о собственной жизни?",
           "anchor": "О чём же книга на самом деле договорилась с нами…",
-          "shortSrc": "media/shorts/circle_30.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c30/audio.m4a",
+            "duration": 121.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c30/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c30/s01.webp",
+                "depth": "media/short_decks/c30/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.66,
+                "src": "media/short_decks/c30/s02.webp",
+                "depth": "media/short_decks/c30/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.31,
+                "src": "media/short_decks/c30/s03.webp",
+                "depth": "media/short_decks/c30/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.97,
+                "src": "media/short_decks/c30/s04.webp",
+                "depth": "media/short_decks/c30/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.62,
+                "src": "media/short_decks/c30/s05.webp",
+                "depth": "media/short_decks/c30/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.28,
+                "src": "media/short_decks/c30/s06.webp",
+                "depth": "media/short_decks/c30/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c31_ch11_1",
@@ -2319,10 +3927,63 @@
           "time": 101.18,
           "question": "Почему в книге нет «подушки горя», а почти половина читателей называет её нечитаемым «кирпичом» — дефект стиля или входной фильтр?",
           "anchor": "Почему в книге нет «подушки горя», а почти половина читателей…",
-          "shortSrc": "media/shorts/circle_31.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c31/audio.m4a",
+            "duration": 111.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c31/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c31/s01.webp",
+                "depth": "media/short_decks/c31/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.53,
+                "src": "media/short_decks/c31/s02.webp",
+                "depth": "media/short_decks/c31/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.07,
+                "src": "media/short_decks/c31/s03.webp",
+                "depth": "media/short_decks/c31/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.6,
+                "src": "media/short_decks/c31/s04.webp",
+                "depth": "media/short_decks/c31/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.13,
+                "src": "media/short_decks/c31/s05.webp",
+                "depth": "media/short_decks/c31/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.66,
+                "src": "media/short_decks/c31/s06.webp",
+                "depth": "media/short_decks/c31/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.2,
+                "src": "media/short_decks/c31/s07.webp",
+                "depth": "media/short_decks/c31/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c32_ch11_2",
@@ -2330,10 +3991,63 @@
           "time": 169.04,
           "question": "Чего читатель на самом деле боится за себя у Клаузевица — страх «внутренней потери управления» и бессилия разума?",
           "anchor": "Чего читатель на самом деле боится за себя у Клаузевица…",
-          "shortSrc": "media/shorts/circle_32.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c32/audio.m4a",
+            "duration": 139.76,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c32/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c32/s01.webp",
+                "depth": "media/short_decks/c32/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.54,
+                "src": "media/short_decks/c32/s02.webp",
+                "depth": "media/short_decks/c32/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.07,
+                "src": "media/short_decks/c32/s03.webp",
+                "depth": "media/short_decks/c32/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.61,
+                "src": "media/short_decks/c32/s04.webp",
+                "depth": "media/short_decks/c32/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.15,
+                "src": "media/short_decks/c32/s05.webp",
+                "depth": "media/short_decks/c32/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.69,
+                "src": "media/short_decks/c32/s06.webp",
+                "depth": "media/short_decks/c32/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.22,
+                "src": "media/short_decks/c32/s07.webp",
+                "depth": "media/short_decks/c32/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c33_ch11_3",
@@ -2341,10 +4055,63 @@
           "time": 217.0,
           "question": "Как фраза «добродушие пагубно» и образ «движения под водой» взламывают три реальные защиты читателя?",
           "anchor": "Как фраза «добродушие пагубно» и образ «движения под водой» взламывают…",
-          "shortSrc": "media/shorts/circle_33.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c33/audio.m4a",
+            "duration": 132.89,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c33/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c33/s01.webp",
+                "depth": "media/short_decks/c33/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.56,
+                "src": "media/short_decks/c33/s02.webp",
+                "depth": "media/short_decks/c33/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.11,
+                "src": "media/short_decks/c33/s03.webp",
+                "depth": "media/short_decks/c33/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.67,
+                "src": "media/short_decks/c33/s04.webp",
+                "depth": "media/short_decks/c33/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.22,
+                "src": "media/short_decks/c33/s05.webp",
+                "depth": "media/short_decks/c33/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.78,
+                "src": "media/short_decks/c33/s06.webp",
+                "depth": "media/short_decks/c33/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 115.33,
+                "src": "media/short_decks/c33/s07.webp",
+                "depth": "media/short_decks/c33/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch11_4",
@@ -2352,10 +4119,69 @@
           "time": 260.3,
           "question": "Клаузевиц в совете директоров и в компьютерных стратегиях: что «Маркетинговые войны» и «туман войны» в играх берут у него — и что безвозвратно теряют?",
           "anchor": "Клаузевиц в совете директоров и в компьютерных стратегиях: что «Маркетинговые…",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 111.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.74,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.48,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.22,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.96,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.7,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.44,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.18,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c35_ch11_5",
@@ -2363,10 +4189,57 @@
           "time": 329.9,
           "question": "Скрытая идея книги и современная индустрия «бумажных фреймворков»: что остаётся, когда сгорают все инструкции?",
           "anchor": "Что же остаётся человеку в мире современной индустрии «бумажных фреймворков»…",
-          "shortSrc": "media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 127.13,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.52,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.04,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.56,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.09,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.61,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
